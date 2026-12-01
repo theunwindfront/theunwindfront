@@ -14,6 +14,8 @@
 [![Website](https://img.shields.io/badge/sagarpansuriya.in-5B5BD6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sagarpansuriya.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagarpansuriya/)
 [![X](https://img.shields.io/badge/@frontendbysagar-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/frontendbysagar/)
+[![/dev/null](https://img.shields.io/badge//dev/null-000000?style=for-the-badge&logo=terminal&logoColor=white)](https://dev-null.sh/@theunwindfront)
+[![Ollama](https://img.shields.io/badge/Ollama-indus--5m-blue?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/theunwindfront/indus-5m)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@theunwindfront)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pansuriya.sagar94@gmail.com)
 
@@ -77,6 +79,7 @@ open_to:    consulting & OSS
 <td width="50%" valign="top">
 
 ### 🛠️ Building
+- 🧠 **[Indus-5M](https://ollama.com/theunwindfront/indus-5m)** — a 5.52M-parameter conversational LLM trained 100% from scratch, published on Ollama ([Interactive Demo](https://sagarpansuriya.in/showcase/industry-chatbot/))
 - 🛡️ **SafePaste** — a privacy-first AI browser extension powered by local LLMs
 - 🔊 **NativePHP plugins** for native features on Android & iOS
 - 🧪 **NativePHP Lab** — a browser playground for the ecosystem
@@ -186,6 +189,7 @@ open_to:    consulting & OSS
 
 | Project | What it does | Impact |
 |---------|--------------|--------|
+| 🧠 [**Indus-5M**](https://ollama.com/theunwindfront/indus-5m) | 100% from-scratch 5.52M conversational LLM with custom SentencePiece BPE tokenizer, exported to GGUF for Ollama (`ollama run theunwindfront/indus-5m`) | Available on **[Ollama Hub](https://ollama.com/theunwindfront/indus-5m)** & [Showcase Demo](https://sagarpansuriya.in/showcase/industry-chatbot/) |
 | 🛡️ [**SafePaste**](https://github.com/theunwindfront/safepaste-ai-extension) | AI-powered browser extension that hides names, emails, keys and amounts before you paste into ChatGPT, Claude or Gemini — then restores real values in the reply | Detection runs **100% locally** with Ollama |
 | 🔊 [**NativePHP Audio**](https://nativephp.com/plugins/theunwindfront/nativephp-audio) | Official NativePHP plugin — native audio for PHP apps on Android & iOS | Playback in **2,000+ mobile builds** |
 | 🧪 [**NativePHP Lab**](https://sagarpansuriya.in/nativephp-lab/) | Interactive, browser-based sandbox for exploring NativePHP | Cut onboarding time by **~70%** |
@@ -231,6 +235,7 @@ open_to:    consulting & OSS
 
 ### ✍️ Writer
 📝 **35+ long-form articles** <br>
+💻 [/dev/null @theunwindfront](https://dev-null.sh/@theunwindfront) <br>
 🧱 Laravel · WordPress · NativePHP <br>
 ⚡ Performance & modern CSS <br>
 🤖 AI for working developers <br>
@@ -277,6 +282,8 @@ open_to:    consulting & OSS
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=theunwindfront&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8F8FEF&fire=8F8FEF&currStreakLabel=8F8FEF)](https://sagarpansuriya.in)
 
+[![/dev/null activity](https://dev-null.sh/@theunwindfront/graph.svg?theme=auto)](https://dev-null.sh/@theunwindfront)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theunwindfront/theunwindfront.github.io/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theunwindfront/theunwindfront.github.io/output/github-snake.svg" />
@@ -294,6 +301,7 @@ open_to:    consulting & OSS
 
 [![Get in touch](https://img.shields.io/badge/Get%20in%20touch-5B5BD6?style=for-the-badge&logo=maildotru&logoColor=white)](https://sagarpansuriya.in/#contact)
 [![Read the blog](https://img.shields.io/badge/Read%20the%20blog-1A1A2E?style=for-the-badge&logo=rss&logoColor=white)](https://sagarpansuriya.in/blog/)
+[![Follow on /dev/null](https://img.shields.io/badge//dev/null-000000?style=for-the-badge&logo=terminal&logoColor=white)](https://dev-null.sh/@theunwindfront)
 [![Download CV](https://img.shields.io/badge/View%20CV-1A1A2E?style=for-the-badge&logo=readdotcv&logoColor=white)](https://sagarpansuriya.in/cv/)
 
 **10+ years · Laravel · WordPress · NativePHP · Tailwind CSS · Alpine.js · Frontend Architecture**
