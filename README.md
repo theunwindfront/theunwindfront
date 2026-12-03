@@ -166,7 +166,7 @@ open_to:    consulting & OSS
 
 ### 🛡️ How I keep it sane
 - 🏠 **Local-first models** with Ollama for private data
-- 🔒 **No secrets in prompts** — that's why I built [SafePaste](https://github.com/theunwindfront/safepaste-ai-extension)
+- 🔒 **No secrets in prompts** — that's why I built [SafePaste](https://sagarpansuriya.in/showcase/safepaste/SafePaste-presentation.pdf)
 - 🧪 **Evals over vibes** — LLM eval suites before shipping AI features
 - 👀 **Human review** on every AI-written line that ships
 
@@ -182,7 +182,7 @@ open_to:    consulting & OSS
 <div align="center">
 
 [![tailwindcss-fluid-scale](https://github-stats-extended.vercel.app/api/pin/?username=theunwindfront&repo=tailwindcss-fluid-scale&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=8F8FEF&icon_color=8F8FEF)](https://github.com/theunwindfront/tailwindcss-fluid-scale)
-[![safepaste-ai-extension](https://github-stats-extended.vercel.app/api/pin/?username=theunwindfront&repo=safepaste-ai-extension&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=8F8FEF&icon_color=8F8FEF)](https://github.com/theunwindfront/safepaste-ai-extension)
+[![awesome-ollama-models](https://github-stats-extended.vercel.app/api/pin/?username=theunwindfront&repo=awesome-ollama-models&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=8F8FEF&icon_color=8F8FEF)](https://github.com/theunwindfront/awesome-ollama-models)
 [![laravel-blade-variants](https://github-stats-extended.vercel.app/api/pin/?username=theunwindfront&repo=laravel-blade-variants&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=8F8FEF&icon_color=8F8FEF)](https://github.com/theunwindfront/laravel-blade-variants)
 
 </div>
