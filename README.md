@@ -209,9 +209,9 @@ open_to:    consulting & OSS
 <!-- BLOG-POST-LIST:START -->
 - [Laravel for Rust and Laravel for Go: Features, Benefits, and Setup Guide](https://sagarpansuriya.in/blog/laravel-rust-and-laravel-go-guide/) *(Dec 2026)*
 - [WordPress Studio: The Local WordPress Platform Built for AI Workflows](https://sagarpansuriya.in/blog/wordpress-studio-ai-local-development/) *(Dec 2026)*
+- [Git Workflows for Small Frontend Teams: A Sensible Default](https://sagarpansuriya.in/blog/git-workflows-small-frontend-teams/) *(Dec 2026)*
 - [Talking About Technical Debt With Non-Technical Stakeholders](https://sagarpansuriya.in/blog/technical-debt-conversations-stakeholders/) *(Dec 2026)*
 - [Testing LLM Features Like Code: A Small Eval Suite for Your App](https://sagarpansuriya.in/blog/llm-eval-suite-for-your-app/) *(Dec 2026)*
-- [Dark Mode Done Right: color-scheme, light-dark() and a Toggle That Doesn't Flash](https://sagarpansuriya.in/blog/dark-mode-light-dark-color-scheme/) *(Dec 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts on sagarpansuriya.in](https://sagarpansuriya.in/blog/) — every post has an "Explore with AI" summary built in.
