@@ -207,11 +207,11 @@ open_to:    consulting & OSS
 ## ✍️ Recent Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Securing NativePHP Apps: What Ships in the Bundle and What Never Should](https://sagarpansuriya.in/blog/securing-nativephp-apps/) *(Dec 2026)*
 - [The WordPress Interactivity API for Alpine.js Developers](https://sagarpansuriya.in/blog/wordpress-interactivity-api-for-alpine-developers/) *(Dec 2026)*
 - [Git Workflows for Small Frontend Teams: A Sensible Default](https://sagarpansuriya.in/blog/git-workflows-small-frontend-teams/) *(Dec 2026)*
 - [Talking About Technical Debt With Non-Technical Stakeholders](https://sagarpansuriya.in/blog/technical-debt-conversations-stakeholders/) *(Dec 2026)*
 - [Laravel for Rust and Laravel for Go: Features, Benefits, and Setup Guide](https://sagarpansuriya.in/blog/laravel-rust-and-laravel-go-guide/) *(Dec 2026)*
-- [WordPress Studio: The Local WordPress Platform Built for AI Workflows](https://sagarpansuriya.in/blog/wordpress-studio-ai-local-development/) *(Dec 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts on sagarpansuriya.in](https://sagarpansuriya.in/blog/) — every post has an "Explore with AI" summary built in.
