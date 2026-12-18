@@ -207,11 +207,11 @@ open_to:    consulting & OSS
 ## ✍️ Recent Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Local LLMs for Laravel Development with Ollama: Private, Offline and Free to Iterate](https://sagarpansuriya.in/blog/local-llms-ollama-laravel-development/) *(Dec 2026)*
 - [Scroll-Driven Animations in Pure CSS: Progress Bars, Reveals and Parallax](https://sagarpansuriya.in/blog/scroll-driven-animations-css/) *(Dec 2026)*
 - [Designing Laravel APIs Frontends Love: Resources, Envelopes and Types](https://sagarpansuriya.in/blog/laravel-api-resources-frontends-love/) *(Dec 2026)*
 - [Securing NativePHP Apps: What Ships in the Bundle and What Never Should](https://sagarpansuriya.in/blog/securing-nativephp-apps/) *(Dec 2026)*
 - [The WordPress Interactivity API for Alpine.js Developers](https://sagarpansuriya.in/blog/wordpress-interactivity-api-for-alpine-developers/) *(Dec 2026)*
-- [Git Workflows for Small Frontend Teams: A Sensible Default](https://sagarpansuriya.in/blog/git-workflows-small-frontend-teams/) *(Dec 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts on sagarpansuriya.in](https://sagarpansuriya.in/blog/) — every post has an "Explore with AI" summary built in.
