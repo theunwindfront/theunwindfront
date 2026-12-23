@@ -207,11 +207,11 @@ open_to:    consulting & OSS
 ## ✍️ Recent Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [ACF Blocks with Sage and Blade: Custom Gutenberg Blocks Without React](https://sagarpansuriya.in/blog/acf-blocks-sage-blade/) *(Dec 2026)*
 - [Testing Alpine.js Components: Unit, DOM and Browser Tests for TALL Apps](https://sagarpansuriya.in/blog/testing-alpinejs-components/) *(Dec 2026)*
 - [Image Performance in 2026: AVIF, srcset, sizes and fetchpriority Done Right](https://sagarpansuriya.in/blog/image-performance-avif-srcset-fetchpriority/) *(Dec 2026)*
 - [Local LLMs for Laravel Development with Ollama: Private, Offline and Free to Iterate](https://sagarpansuriya.in/blog/local-llms-ollama-laravel-development/) *(Dec 2026)*
 - [Scroll-Driven Animations in Pure CSS: Progress Bars, Reveals and Parallax](https://sagarpansuriya.in/blog/scroll-driven-animations-css/) *(Dec 2026)*
-- [Designing Laravel APIs Frontends Love: Resources, Envelopes and Types](https://sagarpansuriya.in/blog/laravel-api-resources-frontends-love/) *(Dec 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts on sagarpansuriya.in](https://sagarpansuriya.in/blog/) — every post has an "Explore with AI" summary built in.
