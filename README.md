@@ -211,11 +211,11 @@ open_to:    consulting & OSS
 ## ✍️ Recent Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Where AI Actually Helps in Frontend Work (and Where It Doesn't)](https://sagarpansuriya.in/blog/where-ai-helps-frontend-work/) *(Dec 2026)*
 - [A Security Checklist for Frontend-Heavy Laravel Apps](https://sagarpansuriya.in/blog/laravel-security-checklist-frontend-heavy-apps/) *(Dec 2026)*
 - [Writing Technical Documentation Your Team Will Actually Read](https://sagarpansuriya.in/blog/technical-docs-your-team-reads/) *(Dec 2026)*
 - [ACF Blocks with Sage and Blade: Custom Gutenberg Blocks Without React](https://sagarpansuriya.in/blog/acf-blocks-sage-blade/) *(Dec 2026)*
 - [Testing Alpine.js Components: Unit, DOM and Browser Tests for TALL Apps](https://sagarpansuriya.in/blog/testing-alpinejs-components/) *(Dec 2026)*
-- [Image Performance in 2026: AVIF, srcset, sizes and fetchpriority Done Right](https://sagarpansuriya.in/blog/image-performance-avif-srcset-fetchpriority/) *(Dec 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts on sagarpansuriya.in](https://sagarpansuriya.in/blog/) — every post has an "Explore with AI" summary built in.
