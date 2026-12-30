@@ -5,13 +5,14 @@
 
 # Sagar Pansuriya
 
-#### Technical Lead · Frontend Architect · NativePHP Plugin Author · Speaker
+#### Technical Lead · Co-founder of [ToolsBySaZu](https://toolsbysazu.in/) · Frontend Architect · NativePHP Plugin Author · Speaker
 
 <a href="https://sagarpansuriya.in">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=8F8FEF&center=true&vCenter=true&width=720&height=46&lines=Technical+Lead+%40+Acquaint+Softtech;10%2B+years+%C2%B7+100%2B+web+apps+shipped;Laravel+%C2%B7+WordPress+%C2%B7+NativePHP+%C2%B7+Tailwind+CSS;Turning+legacy+into+fast%2C+maintainable+architecture;Writing+about+frontend+architecture+%26+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=8F8FEF&center=true&vCenter=true&width=720&height=46&lines=Technical+Lead+%40+Acquaint+Softtech;Co-founder+%40+ToolsBySaZu+(toolsbysazu.in);10%2B+years+%C2%B7+100%2B+web+apps+shipped;Laravel+%C2%B7+WordPress+%C2%B7+NativePHP+%C2%B7+Tailwind+CSS;Turning+legacy+into+fast%2C+maintainable+architecture;Writing+about+frontend+architecture+%26+AI" alt="Typing SVG" />
 </a>
 
 [![Website](https://img.shields.io/badge/sagarpansuriya.in-5B5BD6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sagarpansuriya.in)
+[![ToolsBySaZu](https://img.shields.io/badge/ToolsBySaZu-0F766E?style=for-the-badge&logo=sparkles&logoColor=white)](https://toolsbysazu.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagarpansuriya/)
 [![X](https://img.shields.io/badge/@frontendbysagar-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/frontendbysagar/)
 [![/dev/null](https://img.shields.io/badge//dev/null-000000?style=for-the-badge&logo=terminal&logoColor=white)](https://dev-null.sh/@theunwindfront)
@@ -40,7 +41,7 @@
 
 ## 👋 Who I Am
 
-I'm a **Technical Lead and Frontend Architect** with **10+ years** scaling SaaS and enterprise content platforms — and **100+ web applications shipped**. Backend-leaning, performance-obsessed, and active in the open-source **NativePHP** ecosystem.
+I'm a **Technical Lead, Frontend Architect**, and **Co-founder of [ToolsBySaZu](https://toolsbysazu.in/)** with **10+ years** scaling SaaS and enterprise content platforms — and **100+ web applications shipped**. Backend-leaning, performance-obsessed, and active in the open-source **NativePHP** ecosystem.
 
 At **Acquaint Softtech** I make sure the team has everything it needs to ship: keeping a close eye on each project, spotting risks early, and clearing blockers.
 
@@ -54,6 +55,7 @@ My path ran from **graphic design → web design → frontend engineering → ar
 ```yaml
 name:       Sagar Pansuriya
 role:       Technical Lead
+co_founder: ToolsBySaZu (toolsbysazu.in)
 company:    Acquaint Softtech
 based:      Ahmedabad, India 🇮🇳
 experience: 10+ years
@@ -79,6 +81,7 @@ open_to:    consulting & OSS
 <td width="50%" valign="top">
 
 ### 🛠️ Building
+- 🧰 **[ToolsBySaZu](https://toolsbysazu.in/)** — Co-founder of a privacy-first suite of **814+ free browser tools** (PDF, Image, AI Writing, SEO, Finance & Developer utilities)
 - 🧠 **[Indus-5M](https://ollama.com/theunwindfront/indus-5m)** — a 5.52M-parameter conversational LLM trained 100% from scratch, published on Ollama ([Interactive Demo](https://sagarpansuriya.in/showcase/industry-chatbot/))
 - 🛡️ **SafePaste** — a privacy-first AI browser extension powered by local LLMs
 - 🔊 **NativePHP plugins** for native features on Android & iOS
@@ -189,6 +192,7 @@ open_to:    consulting & OSS
 
 | Project | What it does | Impact |
 |---------|--------------|--------|
+| 🧰 [**ToolsBySaZu**](https://toolsbysazu.in/) | Co-founded privacy-first platform of **814+ free browser tools** across PDF, Image, AI Writing, SEO, Finance, Document & Developer categories | **Zero uploads**, no signup, 100% client-side |
 | 🧠 [**Indus-5M**](https://ollama.com/theunwindfront/indus-5m) | 100% from-scratch 5.52M conversational LLM with custom SentencePiece BPE tokenizer, exported to GGUF for Ollama (`ollama run theunwindfront/indus-5m`) | Available on **[Ollama Hub](https://ollama.com/theunwindfront/indus-5m)** & [Showcase Demo](https://sagarpansuriya.in/showcase/industry-chatbot/) |
 | 🛡️ [**SafePaste**](https://github.com/theunwindfront/safepaste-ai-extension) | AI-powered browser extension that hides names, emails, keys and amounts before you paste into ChatGPT, Claude or Gemini — then restores real values in the reply | Detection runs **100% locally** with Ollama |
 | 🔊 [**NativePHP Audio**](https://nativephp.com/plugins/theunwindfront/nativephp-audio) | Official NativePHP plugin — native audio for PHP apps on Android & iOS | Playback in **2,000+ mobile builds** |
@@ -261,6 +265,7 @@ open_to:    consulting & OSS
 
 | When | Role | Where |
 |------|------|-------|
+| 2026 — now | **Co-founder** | [ToolsBySaZu](https://toolsbysazu.in/) |
 | 2024 — now | **Technical Lead** | Acquaint Softtech |
 | 2022 — 2023 | Associate Team Lead | Acquaint Softtech |
 | 2020 — 2021 | Senior Frontend Developer | Acquaint Softtech |
